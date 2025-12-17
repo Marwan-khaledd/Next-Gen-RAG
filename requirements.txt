@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+langchain-community
+langchain-google-genai
+langchain-huggingface
+faiss-cpu
+pypdf
+groq
+python-dotenv

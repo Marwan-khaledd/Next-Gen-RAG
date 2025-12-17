@@ -1,0 +1,4 @@
+cd client
+npm run dev
+
+python -m uvicorn main:app --reload
